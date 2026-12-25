@@ -1,0 +1,11 @@
+{
+  "name": "Cilegon Undercover",
+  "short_name": "Undercover",
+  "lang": "id",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#12343b",
+  "theme_color": "#12343b",
+  "icons": [{ "src": "ikon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }]
+}
